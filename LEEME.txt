@@ -1,0 +1,6 @@
+Manifest Studio 2
+Sube todos los archivos de esta carpeta a la raíz del repositorio.
+No borres tu repositorio. Guarda una copia antes de reemplazar archivos.
+GitHub Pages: main / root.
+Funciones locales: texto, voz del dispositivo, imagen y video básico si compatible.
+Los bancos externos se abren aparte; revisa licencias. No hay publicación automática.
